@@ -1,7 +1,7 @@
 
 ### KeywordMeme™ Output Schema
 
-Object (0)
+<Object (0)
 
 This segment of the output contains all pertinent information about the request that was passed through the KeywordMeme API.  It is a single object that contains 12 property values.
 
