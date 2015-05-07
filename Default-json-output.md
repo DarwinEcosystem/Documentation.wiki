@@ -1,5 +1,5 @@
 
-KeywordMeme™ Output Schema
+### KeywordMeme™ Output Schema
 
 Object (0)
 
@@ -18,8 +18,8 @@ status : The current state of the query is expressed as the status.   This statu
 >"success" - the current request has been successfully processed and is available for output.
 
 >"failed" - the current request was not successfully passed through the system, see message for explanation.
-_
-__>status messages not yet implemented:_
+
+>_status messages not yet implemented:_
 
 >"collecting" - the current request data is being collected from the source prior to processing through the system.
 
