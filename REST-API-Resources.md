@@ -1,20 +1,14 @@
-# <a name="h.z30el4yje3sc"></a>
+#REST API v1.1 Resources
 
-# <a name="h.t68lzafyz55u"></a>
+Returns a structured collection of correlated, weighted and clustered terms from a specified information stream segmented in intervals
 
-# <a name="h.gjdgxs"></a><span>REST API v1.1 Resources</span>
-
-<span>Returns a structured collection of correlated, weighted and clustered terms from a specified information stream segmented in intervals.</span>
-
-##### <a name="h.7ng6oy15c79r"></a><span class="c13 c23">(Note that when selecting Twitter as source, Twitter’s search service and, by extension, the Search API is not meant to be an exhaustive source of Tweets. Not all Tweets will be indexed or made available via the search interface.)</span>
+_(Note that when selecting Twitter as source, Twitter’s search service and, by extension, the Search API is not meant to be an exhaustive source of Tweets. Not all Tweets will be indexed or made available via the search interface.)_
 
 ##### <a name="h.fntzyomlpwrg"></a><span>Please Sign in with your </span><span class="c27">[KeywordMeme.com](http://www.google.com/url?q=http%3A%2F%2Fwww.keywordmeme.com%2F&sa=D&sntz=1&usg=AFQjCNG7vGtrtaBkUULEbMV7r1xigffNog)</span><span> service account in order to use the OAuth tool to retrieve your token.</span>
 
 <span class="c42 c50"> </span>
 
 ## <a name="h.z5zqrv8xipa9"></a><span>Resource Information</span>
-
-[](#)[](#)
 
 <table cellpadding="0" cellspacing="0" class="c36">
 
@@ -156,11 +150,6 @@
 
 <span></span>
 
-## <span></span>
-
-* * *
-
-## <span></span>
 
 ## <span>Resource URL</span>
 
@@ -168,7 +157,7 @@
 
 <span>Create a KeywordMeme™ collection based on sources and queries performed by the user.</span>
 
-[](#)[](#)
+---
 
 <table cellpadding="0" cellspacing="0" class="c36">
 
