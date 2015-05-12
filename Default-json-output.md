@@ -193,7 +193,8 @@ Example:
 
 **DAE_keyword_meme inclusion**
 
-When adding `&include_keywordmeme=1` to your api fetch request like: `http://api.keywordmeme.com/v1/fetch?query_token=your_query_id&api_token=your_api_token&include_keywordmeme=1`
+When adding `&include_keywordmeme=1` to your api fetch request like:
+> `http://api.keywordmeme.com/v1/fetch?query_token=your_query_id&api_token=your_api_token&include_keywordmeme=1`
 
 The previous array of keyword meme will get populated with correlated keywords
 
@@ -238,7 +239,7 @@ children: [{
         "2015-05-12 15:48:00 UTC",
         "2015-05-12 15:48:00 UTC"
     ],
-    // Returns how many times this term (“_The name of the term”)_ is found in the current interval
+    // Returns how many times this term (php) is found in the current interval
     keyword_count: "3"
 }, { 
     // Others keywords and correlated keywords might follow:
