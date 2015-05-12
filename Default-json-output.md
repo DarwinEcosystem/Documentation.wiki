@@ -193,3 +193,109 @@ Example:
 
 **DAE_keyword_meme inclusion**
 
+When adding `&include_keywordmeme=1` to your api fetch request like: `http://api.keywordmeme.com/v1/fetch?query_token=your_query_id&api_token=your_api_token&include_keywordmeme=1`
+
+The previous array of keyword meme will get populated with correlated keywords
+
+As seen above:
+```javascript
+            name: "DAE_keyword_meme",
+            // Children presence is optional, it is possible to populate 
+            // the keyword_meme section with the &include_keywordmeme=1
+            // See below for [[DAE_keyword_meme inclusion]]
+            children: []
+        }
+```
+
+Will become:
+
+```javascript
+name: "DAE_keyword_meme",
+children: [{
+
+    // The name of the term
+    name: "php",
+
+    // Will contain all the terms that are associated with this term (here: php) 
+    // throughout the current interval
+    correlated_kws: [
+        "jquery",
+        "certified",
+        "ansible",
+        "rocketinternet",
+    ],
+    // The record pointer to the source record that contains this term (php)
+    // found in the current interval 
+    source_record_ids: [
+        "598153006136299521",
+        "598152824493449216",
+        "598152673209294848"
+    ],
+    // The date/time stamp of each instance of the term (php) 
+    // found in the current interval
+    source_record_dates: [
+        "2015-05-12 15:49:00 UTC",
+        "2015-05-12 15:48:00 UTC",
+        "2015-05-12 15:48:00 UTC"
+    ],
+    // Returns how many times this term (“_The name of the term”)_ is found in the current interval
+    keyword_count: "3"
+}, { 
+    // Others keywords and correlated keywords might follow:
+    name: "developer",
+    correlated_kws: [
+        "jque",
+        "certified",
+        "ansible",
+        "rocketinternet",
+        "aclouddev",
+        "ruby",
+    ],
+    source_record_ids: [
+        "598153006136299521",
+        "598152824493449216",
+        "598152673209294848"
+    ],
+    source_record_dates: [
+        "2015-05-12 15:49:00 UTC",
+        "2015-05-12 15:48:00 UTC",
+        "2015-05-12 15:48:00 UTC"
+    ],
+    keyword_count: "3"
+}, {
+    name: "ruby",
+    correlated_kws: [
+        "certified",
+        "aclouddev",
+        "developer",
+        "19usd",
+        "aws",
+        "php",
+        "online"
+    ],
+    source_record_ids: [
+        "598152824493449216"
+    ],
+    source_record_dates: [
+        "2015-05-12 15:48:00 UTC"
+    ],
+    keyword_count: "1"
+}, {
+    name: "visual",
+    correlated_kws: [
+        "linux",
+        "studio",
+        "written",
+        "kaepora",
+        "exists",
+        "2015"
+    ],
+    source_record_ids: [
+        "598152930752094208"
+    ],
+    source_record_dates: [
+        "2015-05-12 15:49:00 UTC"
+    ],
+    keyword_count: "1"
+}]
+```
