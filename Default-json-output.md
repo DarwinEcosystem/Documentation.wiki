@@ -88,10 +88,16 @@ Its simplified structure looks as follow:
 ```javascript
 {
     name:"DAE_intervals",
-    children: [{
-        some_interval_header_fields: '',
-        children: [{KeywordMeme},{Clusters}]
-    }]
+    children: [
+        {
+            some_interval_header_fields: '',
+            children: [{KeywordMeme},{Clusters}]
+        },
+        {
+            another_interval_header_fields: '',
+            children: [{KeywordMeme},{Clusters}]
+        }
+    ]
 }
 ```
 
