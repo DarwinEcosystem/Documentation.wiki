@@ -1,47 +1,70 @@
 
 ### KeywordMeme™ Output Schema
 
-<span style="color:red"> Object (0) </span>
+The json output contains 2 objects:
+```javascript
+[{Object},{Object}]
+```
+
+ **Object (0)**
 
 This segment of the output contains all pertinent information about the request that was passed through the KeywordMeme API.  It is a single object that contains 12 property values.
 
-name = “DAE_query_info” : Name of object (0)
+Ex:
+```javascript
+{
+    // Name of object
+    name: "DAE_query_info", 
 
-term :  The expression of the API query expression(q).
+    // The expression of the API query expression(q).
+    term: "Javascript", 
 
-query_token : The unique identifier created by the system for this API request.  All subsequent fetch operations are based on this identifier.
+    // The unique identifier created by the system for this API request. 
+    // All subsequent fetch operations are based on this identifier.
+    query_token: "qry_233bf79129abff277c7b4159a1efacbd", 
 
-status : The current state of the query is expressed as the status.   This status states are;
+    // The current state of the query is expressed as the status.   
+    // This status states are {"processing","success","failed","pending"} 
+    // A "collecting" status exists too but is not yet implemented. 
+    status: "success",
 
->"processing" - the data has been collected and being processed through the system.
+    // Represents the value of the geocode used in the API request
+    geocode: null,
 
->"success" - the current request has been successfully processed and is available for output.
+    // Denotes the ISO 639-1 language code used during the API request
+    lang: "en",
 
->"failed" - the current request was not successfully passed through the system, see message for explanation.
+    // The amount of time(in minutes) for each interval for the API request
+    interval_window: 10,
 
->_status messages not yet implemented:_
+    // Indicates the amount of records used to set each interval for the API request 
+    interval_records: 0,
+    max_records: 300,
 
->"collecting" - the current request data is being collected from the source prior to processing through the system.
+    // Indicates the earliest date/time of records returned that was specified 
+    // in the API request.
+    start_date: null,
 
->"pending" - the current request is in queue for collection and processing.
+    // Indicates the latest date/time of records returned that was specified 
+    // in the API request
+    end_date: null,
 
-geocode : represents the value of the geocode used in the API request
+    // Source type that was collected from by the API request.
+    source: "Twitter",
+    
+    // Indicates whether or not the blank intervals should be filled
+    create_blank_interval: true,
 
-lang : denotes the ISO 639-1 language code used during the API request
+    // Indicates if the query is a streaming changing query
+    stream: false,
 
-interval_window : the amount of time(in minutes) for each interval for the API request
+    // Message containing information as to the status, 
+    // KeywordMemes processed or any errors that were encountered from the API request.
+    message: "== Done processing 1266 keyword memes for requestId:qry_233bf79129abff277c7b4159a1efacbd"
+}
+```
 
-interval_records : the amount of records used to set each interval for the API request 
-
-startdate : indicates the earliest date/time of records returned that was specified in the API request.
-
-enddate : indicates the latest date/time of records returned that was specified in the API request
-
-source : source type that was collected from by the API request.
-
-message : message containing information as to the status, KeywordMemes processed or any errors that were encountered from the API request.
-
-Object (1)
+**Object (1)**
 
 This segment of the output contains all the KeywordMemes, and Term Clusters, for all the processed and defined intervals in a chronological and hierarchical array data structure.
 
@@ -98,4 +121,3 @@ children(array) : each interval returns the following sections:  An interval "he
 >name = “_the name of the terms in this cluster_”
 
 >keyword_count : returns how many times this keyword appears in the given interval
-
