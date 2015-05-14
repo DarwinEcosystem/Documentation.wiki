@@ -22,7 +22,7 @@ _(Note that when selecting Twitter as source, Twitter’s search service and, by
 
 </td>
 
-<td class="c32" colspan="1" rowspan="1">
+<td class="c25" colspan="1" rowspan="1">
 
 <span class="c0">Yes</span>
 
@@ -54,7 +54,7 @@ _(Note that when selecting Twitter as source, Twitter’s search service and, by
 
 </td>
 
-<td class="c32" colspan="1" rowspan="1">
+<td class="c25" colspan="1" rowspan="1">
 
 <span class="c0">Required</span>
 
@@ -86,7 +86,7 @@ _(Note that when selecting Twitter as source, Twitter’s search service and, by
 
 </td>
 
-<td class="c32" colspan="1" rowspan="1">
+<td class="c25" colspan="1" rowspan="1">
 
 <span class="c0">GET</span>
 
@@ -120,7 +120,7 @@ _(Note that when selecting Twitter as source, Twitter’s search service and, by
 
 </td>
 
-<td class="c32" colspan="1" rowspan="1">
+<td class="c25" colspan="1" rowspan="1">
 
 <span class="c0">KeywordMeme Collection</span>
 
