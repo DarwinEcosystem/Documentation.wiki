@@ -1,4 +1,4 @@
-#REST API v1.1 Resources
+#KeywordMeme™ REST API v1.1 Resources
 
 Returns a structured collection of correlated, weighted and clustered terms from a specified information stream segmented in intervals
 
@@ -182,6 +182,7 @@ _(Note that when selecting Twitter as source, Twitter’s search service and, by
 <span class="c3 c9">Description</span>
 
 </td>
+
 
 </tr>
 
@@ -586,3 +587,5 @@ Must also include the details=1 parameter.</span>
 </table>
 
 <span></span>
+
+#### Copyright (c) 2015 Darwin Ecosystem LLC
