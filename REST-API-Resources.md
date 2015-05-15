@@ -587,5 +587,3 @@ Must also include the details=1 parameter.</span>
 </table>
 
 <span></span>
-
-#### Copyright (c) 2015 Darwin Ecosystem LLC
