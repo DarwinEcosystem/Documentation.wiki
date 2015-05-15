@@ -4,7 +4,7 @@ Returns a structured collection of correlated, weighted and clustered terms from
 
 _(Note that when selecting Twitter as source, Twitter’s search service and, by extension, the Search API is not meant to be an exhaustive source of Tweets. Not all Tweets will be indexed or made available via the search interface.)_
 
-##### <a name="h.fntzyomlpwrg"></a><span>Please Sign in with your </span><span class="c27">[KeywordMeme.com](http://www.google.com/url?q=http%3A%2F%2Fwww.keywordmeme.com%2F&sa=D&sntz=1&usg=AFQjCNG7vGtrtaBkUULEbMV7r1xigffNog)</span><span> service account in order to use the OAuth tool to retrieve your token.</span>
+##### <a name="h.fntzyomlpwrg"></a><span>Sign in with your </span><span class="c27">[KeywordMeme.com](http://www.google.com/url?q=http%3A%2F%2Fwww.keywordmeme.com%2F&sa=D&sntz=1&usg=AFQjCNG7vGtrtaBkUULEbMV7r1xigffNog)</span><span> service account in order to use the OAuth tool to retrieve your token.</span>
 
 <span class="c42 c50"> </span>
 
