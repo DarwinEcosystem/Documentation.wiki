@@ -514,13 +514,45 @@ Must also include the details=1 parameter.</span>
 
 <td class="c24" colspan="1" rowspan="1">
 
-## <a name="h.bvcm6e5j40ra"></a><span class="c6">Additional</span>
-
-## <a name="h.ew8acxtiit8"></a><span class="c6">Resources</span>
-
-<span class="c3 c9"></span>
 
 </td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+## <a name="h.bvcm6e5j40ra"></a><span class="c6">Additional Resources</span>
+
+
+<table cellpadding="0" cellspacing="0" class="c36">
+
+<tbody>
+
+<tbody>
+
+<tr class="c25">
+
+<td class="c37" colspan="1" rowspan="1">
+
+<span class="c13 c45">Parameters</span>
+
+</td>
+
+<td class="c47" colspan="1" rowspan="1">
+
+<span class="c9 c39 c13 c45 c51"></span>
+
+</td>
+
+<td class="c46" colspan="1" rowspan="1">
+
+<span class="c3 c9">Description</span>
+
+</td>
+
+</tr>
 
 <td class="c10" colspan="1" rowspan="1">
 
@@ -530,10 +562,11 @@ Must also include the details=1 parameter.</span>
 
 <td class="c53" colspan="1" rowspan="1">
 
-<span class="c13">Return a</span> <span class="c13 c42"> info/status</span> <span class="c9 c39 c13 c51 c55">collection of all or a single query of a user.</span>
-
 <span class="c13">http://api.KeywordMeme.com/v1/queries?</span>
 
+</td>
+
+<td> <span class="c13">Return a</span> <span class="c13 c42"> info/status</span> <span class="c9 c39 c13 c51 c55">collection of all or a single query of a user.</span>
 </td>
 
 </tr>
