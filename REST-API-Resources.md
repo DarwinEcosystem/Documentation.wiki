@@ -428,7 +428,7 @@ blogs</span>
 <td class="c11" colspan="1" rowspan="1">
 
 <span class="c3 c9">If present & =1, returns the Master KeywordMeme section of the output.  For the default value = 0, only the clustered KeywordMemes will be returned in the output.</span>
-
+<span class="c3 c9"><strong>include_KeywordMeme=1 MUST be present at first fetch call to be available later. </strong> </span>
 <span class="c7 c9 c39">Example: include_KeywordMeme=1</span>
 
 </td>
@@ -546,7 +546,7 @@ Must also include the details=1 parameter.</span>
 
 </td>
 
-<td class="c46" colspan="1" rowspan="1">
+<td class="c56" colspan="2" rowspan="1">
 
 <span class="c3 c9">Description</span>
 
